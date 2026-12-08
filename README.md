@@ -8,7 +8,7 @@ A single sentence of advice for someone starting over, written to be acted on to
 
 ## Entry
 
-> Make today small: one drawer, one meal, one walk — a life is rebuilt at that size.
+> You can miss the old kitchen and still put one plate out tonight.
 
 ## How it works
 
