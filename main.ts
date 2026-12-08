@@ -3,7 +3,7 @@
 import { writeFileSync, mkdirSync, chmodSync } from "node:fs";
 
 const ENTRY =
-  "Make today small: one drawer, one meal, one walk — a life is rebuilt at that size.";
+  "You can miss the old kitchen and still put one plate out tonight.";
 
 function checkGateLimits(text: string): void {
   const chars = [...text];
